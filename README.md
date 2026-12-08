@@ -15,6 +15,16 @@ The project integrates LiDAR, inertial, and RGB observations to reconstruct indo
 
 The thesis describes cross-checking 2D and 3D detections. The archived code provides a ROS image inference entry point and a separate TR3D inference entry point. See [reproduction notes](REPRODUCIBILITY.md) for the workflow.
 
+## Quick start
+
+Run the synthetic registration and colour-export demonstration with Python 3.8 or newer.
+
+```sh
+python run_demo.py --output synthetic-map.ply
+```
+
+The demo verifies that six synthetic observations register to four distinct coloured points. It uses the Python standard library. See the [ROS replay checklist](ROS_REPLAY.md) for the separate historical mapping workflow and [reproduction notes](REPRODUCIBILITY.md) for the perception dependencies.
+
 ## Upstream projects
 
 - [R3LIVE](https://github.com/hku-mars/r3live) provides the LiDAR–inertial–visual mapping framework.
